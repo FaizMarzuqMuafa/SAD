@@ -1,0 +1,90 @@
+{
+  "noiseKey": {
+    "private": {
+      "type": "Buffer",
+      "data": "yFgUyrZXheY9MlVnTc2FCMtf9bu1taOCAnXuATBvNkQ="
+    },
+    "public": {
+      "type": "Buffer",
+      "data": "lAPsWYXoyc7P/jRo9KJWMzjde6ipz0bQ97AIhk3OTj4="
+    }
+  },
+  "pairingEphemeralKeyPair": {
+    "private": {
+      "type": "Buffer",
+      "data": "yOBbCqpKCjVx+usz4IzW6rLpw0ulNJeGOoClWScOf1s="
+    },
+    "public": {
+      "type": "Buffer",
+      "data": "BE5yHYg0iCYA+p7vL9207FviMNcsDlNJX80eLhD+33E="
+    }
+  },
+  "signedIdentityKey": {
+    "private": {
+      "type": "Buffer",
+      "data": "cAn4tBfqdOZXdNFIBM1t8xxlHodvH5I2dPznaR5bZ34="
+    },
+    "public": {
+      "type": "Buffer",
+      "data": "xevAO/z4YW7NMu/gM11xDCC4QYMomOb2Thx6zVRXsEQ="
+    }
+  },
+  "signedPreKey": {
+    "keyPair": {
+      "private": {
+        "type": "Buffer",
+        "data": "gOnshu/FKCzMytMp9gtd/K8IZb/FowcedPvBk8GC41I="
+      },
+      "public": {
+        "type": "Buffer",
+        "data": "i9pHJwvJ0FfTdbaXx31oeeR57h37XpvQAzKofPwwFXs="
+      }
+    },
+    "signature": {
+      "type": "Buffer",
+      "data": "/A0x/gkovrGFhFf8xm+Cdzux6g3d3B60W+sqPOJhQXXeU2/XGk/WxDebyJ3mkwW6uch/V2D0Eqzyl5cQwJrqgw=="
+    },
+    "keyId": 1
+  },
+  "registrationId": 6,
+  "advSecretKey": "qU4Mt3GmzjJcSA94C+bJmdJpoO4HIsZgz0qtJKNqaMg=",
+  "processedHistoryMessages": [],
+  "nextPreKeyId": 813,
+  "firstUnuploadedPreKeyId": 813,
+  "accountSyncCounter": 0,
+  "accountSettings": {
+    "unarchiveChats": false
+  },
+  "registered": true,
+  "pairingCode": "YANNRZYY",
+  "routingInfo": {
+    "type": "Buffer",
+    "data": "CBIICAgN"
+  },
+  "me": {
+    "id": "6285187343572:15@s.whatsapp.net",
+    "name": "idk",
+    "lid": "106855313465588:15@lid"
+  },
+  "account": {
+    "details": "CNX56IQFENP+3tgGGBAgASgA",
+    "accountSignatureKey": "h/AwHeMeMIodhrwb9NFAzeT73HQD43d/VkzXtJV66gM=",
+    "accountSignature": "/UdZac5kcADAvh7b+UeNtRsHfdk6p+w/hZbqfEY1te0Q7B8LpYoStIGm5EOO4WPCRP4NLNZqo5ivP8pg+0twCg==",
+    "deviceSignature": "aqBapukbosvHXxHWApa4yIOXljs/mOJPhAhG7ykbkE/zDD7pcBrSTCSHOlLLzHHtCRavSmnO+zGwlVf+osx9hw=="
+  },
+  "signalIdentities": [
+    {
+      "identifier": {
+        "name": "106855313465588:15@lid",
+        "deviceId": 0
+      },
+      "identifierKey": {
+        "type": "Buffer",
+        "data": "BYfwMB3jHjCKHYa8G/TRQM3k+9x0A+N3f1ZM17SVeuoD"
+      }
+    }
+  ],
+  "platform": "smba",
+  "lastAccountSyncTimestamp": 1796718424,
+  "myAppStateKeyId": "AAAAAJOj"
+}
