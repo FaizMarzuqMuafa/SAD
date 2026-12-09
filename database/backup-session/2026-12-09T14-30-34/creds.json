@@ -2,182 +2,182 @@
   "noiseKey": {
     "private": {
       "type": "Buffer",
-      "data": "yFgUyrZXheY9MlVnTc2FCMtf9bu1taOCAnXuATBvNkQ="
+      "data": "kDkcONUw2t96SRyK3Mcm4Ip8KZ6DKDc643mKwi6KJnw="
     },
     "public": {
       "type": "Buffer",
-      "data": "lAPsWYXoyc7P/jRo9KJWMzjde6ipz0bQ97AIhk3OTj4="
+      "data": "w/T5MnbHiq+Oo0+TIRP3i7u1SEOB+qP0e2Wbtoi5kEk="
     }
   },
   "pairingEphemeralKeyPair": {
     "private": {
       "type": "Buffer",
-      "data": "yOBbCqpKCjVx+usz4IzW6rLpw0ulNJeGOoClWScOf1s="
+      "data": "WF/EORPV157SIu+dHEe86p4AU8e6zIA80NnQ5CMGmXk="
     },
     "public": {
       "type": "Buffer",
-      "data": "BE5yHYg0iCYA+p7vL9207FviMNcsDlNJX80eLhD+33E="
+      "data": "Lx3gQSNR6h0XZQ27gO9mnBjhfxskj4M/X9p99jVb/kE="
     }
   },
   "signedIdentityKey": {
     "private": {
       "type": "Buffer",
-      "data": "cAn4tBfqdOZXdNFIBM1t8xxlHodvH5I2dPznaR5bZ34="
+      "data": "APg6fVUeYbmwVakhA87fKNdbC07sC4Y7YEXbqci8I3k="
     },
     "public": {
       "type": "Buffer",
-      "data": "xevAO/z4YW7NMu/gM11xDCC4QYMomOb2Thx6zVRXsEQ="
+      "data": "UYhjx1V1Dww+wNO1Kl9+vvKXXIx8foYmJTjAMLQaK2g="
     }
   },
   "signedPreKey": {
     "keyPair": {
       "private": {
         "type": "Buffer",
-        "data": "gOnshu/FKCzMytMp9gtd/K8IZb/FowcedPvBk8GC41I="
+        "data": "WKv33/snmiHFY7E758WWRZfCENCe4bRp6HpV4L1wI0k="
       },
       "public": {
         "type": "Buffer",
-        "data": "i9pHJwvJ0FfTdbaXx31oeeR57h37XpvQAzKofPwwFXs="
+        "data": "uIR3mukhsl74VH4/qeC4p2aPa0uHxVsvBlw397qqCRs="
       }
     },
     "signature": {
       "type": "Buffer",
-      "data": "/A0x/gkovrGFhFf8xm+Cdzux6g3d3B60W+sqPOJhQXXeU2/XGk/WxDebyJ3mkwW6uch/V2D0Eqzyl5cQwJrqgw=="
+      "data": "ICWHdw15oIGnjKZW8VfTrKhfZwVqQxI+sAgZLn77DitTb3t/1RDwxniwTJeZYYd3DeE3FenNF96zkLmytg19Bg=="
     },
     "keyId": 1
   },
-  "registrationId": 6,
-  "advSecretKey": "qU4Mt3GmzjJcSA94C+bJmdJpoO4HIsZgz0qtJKNqaMg=",
+  "registrationId": 101,
+  "advSecretKey": "eky9JcU/vSS2qjAHbzMGlGTc0z0pmLkXz0An6US254A=",
   "processedHistoryMessages": [
     {
       "key": {
         "remoteJid": "106855313465588@lid",
         "fromMe": true,
-        "id": "A5E91F457DFE1D8D7906979EFFBDA167",
+        "id": "A512A05044D1AA65ECD8A34F62F2257A",
         "participant": "",
         "addressingMode": "lid"
       },
-      "messageTimestamp": 1796718427
+      "messageTimestamp": 1796790565
     },
     {
       "key": {
         "remoteJid": "106855313465588@lid",
         "fromMe": true,
-        "id": "A5FEBE13447D4C68F806FED63B3CC022",
+        "id": "A5B44EDF0B3CDA2C43BF2938150164E3",
         "participant": "",
         "addressingMode": "lid"
       },
-      "messageTimestamp": 1796718428
+      "messageTimestamp": 1796790566
     },
     {
       "key": {
         "remoteJid": "106855313465588@lid",
         "fromMe": true,
-        "id": "A5185BEA37FF5C74E6773EC98B22A58E",
+        "id": "A571D4033901C1EB2F5A1086A6C95B88",
         "participant": "",
         "addressingMode": "lid"
       },
-      "messageTimestamp": 1796718430
+      "messageTimestamp": 1796790569
     },
     {
       "key": {
         "remoteJid": "106855313465588@lid",
         "fromMe": true,
-        "id": "A58091D2FE511FD5DFED81DE3C948296",
+        "id": "A5EE4BE58CC8E2076306703F9D3D8A28",
         "participant": "",
         "addressingMode": "lid"
       },
-      "messageTimestamp": 1796718431
+      "messageTimestamp": 1796790570
     },
     {
       "key": {
         "remoteJid": "106855313465588@lid",
         "fromMe": true,
-        "id": "A51F742DA27FC5CC789B8521232F2CA8",
+        "id": "A526066D8D36F8466FE8774BCDF260DF",
         "participant": "",
         "addressingMode": "lid"
       },
-      "messageTimestamp": 1796718454
+      "messageTimestamp": 1796790583
     },
     {
       "key": {
         "remoteJid": "106855313465588@lid",
         "fromMe": true,
-        "id": "A57A85C5576F100A159A3BC9DAA578F9",
+        "id": "A59C00E2560C10ECBD4F65A0F0397F0D",
         "participant": "",
         "addressingMode": "lid"
       },
-      "messageTimestamp": 1796718477
+      "messageTimestamp": 1796790593
     },
     {
       "key": {
         "remoteJid": "106855313465588@lid",
         "fromMe": true,
-        "id": "A5E423AA96D78C2C5F287CABB475E9D7",
+        "id": "A517E7EB721029EC6153762103E225E3",
         "participant": "",
         "addressingMode": "lid"
       },
-      "messageTimestamp": 1796718506
+      "messageTimestamp": 1796790601
     },
     {
       "key": {
         "remoteJid": "106855313465588@lid",
         "fromMe": true,
-        "id": "A54526B18809629531EE64A5CCE42ED8",
+        "id": "A5C9BBB051379AC7345CFB395A160817",
         "participant": "",
         "addressingMode": "lid"
       },
-      "messageTimestamp": 1796718530
+      "messageTimestamp": 1796790610
     },
     {
       "key": {
         "remoteJid": "106855313465588@lid",
         "fromMe": true,
-        "id": "A566BF20970DEBE73C89526E0060CA6B",
+        "id": "A579EE1ED0FB32EE6586A78D7D67A8E3",
         "participant": "",
         "addressingMode": "lid"
       },
-      "messageTimestamp": 1796718565
+      "messageTimestamp": 1796790618
     },
     {
       "key": {
         "remoteJid": "106855313465588@lid",
         "fromMe": true,
-        "id": "A54AF707A05D018AD6CB29FD8D7C8325",
+        "id": "A5C1DF8FDCED9274EEF14872A9034AA1",
         "participant": "",
         "addressingMode": "lid"
       },
-      "messageTimestamp": 1796718584
+      "messageTimestamp": 1796790626
     },
     {
       "key": {
         "remoteJid": "106855313465588@lid",
         "fromMe": true,
-        "id": "A5577FC663ED522212927BF79107F839",
+        "id": "A58322622905B2D3AE6D2C690740F480",
         "participant": "",
         "addressingMode": "lid"
       },
-      "messageTimestamp": 1796718610
+      "messageTimestamp": 1796790635
     },
     {
       "key": {
         "remoteJid": "106855313465588@lid",
         "fromMe": true,
-        "id": "A59C1EB3FFECDCD19E2071CC1FB73284",
+        "id": "A55258BC9953AA5065109948FA876708",
         "participant": "",
         "addressingMode": "lid"
       },
-      "messageTimestamp": 1796718636
+      "messageTimestamp": 1796790642
     },
     {
       "key": {
         "remoteJid": "106855313465588@lid",
         "fromMe": true,
-        "id": "A5EF29003E3710BE506649DA568DE6F0",
+        "id": "A502FA1D3E751F30E5F0B8F6ACE7CAAB",
         "participant": "",
         "addressingMode": "lid"
       },
-      "messageTimestamp": 1796718638
+      "messageTimestamp": 1796790644
     }
   ],
   "nextPreKeyId": 813,
@@ -188,36 +188,7 @@
   },
   "registered": true,
   "pairingCode": "YANNRZYY",
-  "routingInfo": {
-    "type": "Buffer",
-    "data": "CBIICAgN"
-  },
-  "me": {
-    "id": "6285187343572:15@s.whatsapp.net",
-    "name": "idk",
-    "lid": "106855313465588:15@lid"
-  },
-  "account": {
-    "details": "CNX56IQFENP+3tgGGBAgASgA",
-    "accountSignatureKey": "h/AwHeMeMIodhrwb9NFAzeT73HQD43d/VkzXtJV66gM=",
-    "accountSignature": "/UdZac5kcADAvh7b+UeNtRsHfdk6p+w/hZbqfEY1te0Q7B8LpYoStIGm5EOO4WPCRP4NLNZqo5ivP8pg+0twCg==",
-    "deviceSignature": "aqBapukbosvHXxHWApa4yIOXljs/mOJPhAhG7ykbkE/zDD7pcBrSTCSHOlLLzHHtCRavSmnO+zGwlVf+osx9hw=="
-  },
-  "signalIdentities": [
-    {
-      "identifier": {
-        "name": "106855313465588:15@lid",
-        "deviceId": 0
-      },
-      "identifierKey": {
-        "type": "Buffer",
-        "data": "BYfwMB3jHjCKHYa8G/TRQM3k+9x0A+N3f1ZM17SVeuoD"
-      }
-    }
-  ],
-  "platform": "smba",
-  "lastAccountSyncTimestamp": 1796718431,
-  "myAppStateKeyId": "AAAAAJOj",
+  "lastPropHash": "ZaKT",
   "serverProps": {
     "212": "1",
     "247": "1",
@@ -843,7 +814,7 @@
     "7686": "1",
     "7709": "4",
     "7710": "1",
-    "7734": "2,7,4,3,6,1,5",
+    "7734": "2,7,4,3,1,5",
     "7749": "1",
     "7769": "1",
     "7805": "1",
@@ -920,7 +891,6 @@
     "8814": "1",
     "8858": "1",
     "8859": "1",
-    "8860": "2",
     "8910": "1",
     "8928": "1",
     "8950": "1",
@@ -1874,7 +1844,7 @@
     "32553": "1",
     "32588": "1",
     "32600": "0",
-    "32631": "{\"schema_version\":1,\"session_flag_rules\":[{\"rule_id\":\"about_2_creation\",\"trigger_screen_keys\":[\"settings-drawer\",\"self-profile\"]}]}",
+    "32631": "{\"schema_version\":1,\"session_flag_rules\":[{\"rule_id\":\"about_2_creation\",\"trigger_screen_keys\":[\"settings-drawer\",\"self-profile\"]},{\"rule_id\":\"instants_creator_viewer\",\"trigger_screen_keys\":[\"instant-playback\"]}]}",
     "32632": "460,494,4316",
     "32801": "1",
     "32802": "1",
@@ -2069,13 +2039,45 @@
     "42420": "1",
     "42442": "1",
     "42548": "0",
+    "42915": "1",
     "43013": "1",
     "43014": "1",
     "43254": "1",
     "43809": "0",
     "44152": "12",
     "44567": "0",
-    "45228": "0"
+    "45024": "1",
+    "45228": "0",
+    "45467": "1"
   },
-  "lastPropHash": "12uQMn"
+  "routingInfo": {
+    "type": "Buffer",
+    "data": "CBIICAgN"
+  },
+  "me": {
+    "id": "6285187343572:16@s.whatsapp.net",
+    "name": "idk",
+    "lid": "106855313465588:16@lid"
+  },
+  "account": {
+    "details": "CNX56IQFEJ6y49gGGBEgASgA",
+    "accountSignatureKey": "h/AwHeMeMIodhrwb9NFAzeT73HQD43d/VkzXtJV66gM=",
+    "accountSignature": "tqPWkWBE3RYDDRtDf2QUzW2di0ayvwkNxkN8hfmURHUKdKJyPtXaCVIqzjyiiEBs7WRVUCeq8PBscsydZl/HBA==",
+    "deviceSignature": "RpKOnK1UiqY5LEtmxikx1LdTjCgaEun++pRiNTWaj+7NojMoI7Vog8vRAy9WdPOrP7uODxN8DT5OiRJMVqjnBw=="
+  },
+  "signalIdentities": [
+    {
+      "identifier": {
+        "name": "106855313465588:16@lid",
+        "deviceId": 0
+      },
+      "identifierKey": {
+        "type": "Buffer",
+        "data": "BYfwMB3jHjCKHYa8G/TRQM3k+9x0A+N3f1ZM17SVeuoD"
+      }
+    }
+  ],
+  "platform": "smba",
+  "lastAccountSyncTimestamp": 1796793988,
+  "myAppStateKeyId": "AAAAAJOj"
 }
