@@ -188,7 +188,7 @@
   },
   "registered": true,
   "pairingCode": "YANNRZYY",
-  "lastPropHash": "38Z7bA",
+  "lastPropHash": "3MzMJY",
   "serverProps": {
     "212": "1",
     "247": "1",
@@ -1844,7 +1844,7 @@
     "32553": "1",
     "32588": "1",
     "32600": "0",
-    "32631": "{\"schema_version\":1,\"session_flag_rules\":[{\"rule_id\":\"about_2_creation\",\"trigger_screen_keys\":[\"settings-drawer\",\"self-profile\"]}]}",
+    "32631": "{\"schema_version\":1,\"session_flag_rules\":[{\"rule_id\":\"about_2_creation\",\"trigger_screen_keys\":[\"settings-drawer\",\"self-profile\"]},{\"rule_id\":\"instants_creator_viewer\",\"trigger_screen_keys\":[\"instant-playback\"]}]}",
     "32632": "460,494,4316",
     "32801": "1",
     "32802": "1",
